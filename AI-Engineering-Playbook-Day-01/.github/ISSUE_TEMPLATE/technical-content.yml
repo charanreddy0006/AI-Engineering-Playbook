@@ -1,0 +1,45 @@
+name: Technical content proposal
+description: Propose a new guide, implementation, lab, or engineering case study.
+title: "[Content]: "
+labels: ["content"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Content type
+      options:
+        - Theory and internals
+        - Practical implementation
+        - Hands-on lab
+        - Production engineering
+        - System design case study
+        - Project
+        - Research/resource review
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      placeholder: "e.g. RAG engineering"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or learning gap
+      description: What should this content help readers understand or build?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed scope
+      description: Include prerequisites, expected depth, implementation, and validation.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Primary references
+      description: Add official documentation, papers, specifications, or source code where available.

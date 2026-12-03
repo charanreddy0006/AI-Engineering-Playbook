@@ -1,0 +1,28 @@
+name: Technical correction
+description: Report an incorrect explanation, broken example, or outdated reference.
+title: "[Correction]: "
+labels: ["bug", "technical-review"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File or section
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is incorrect?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or reproduction
+      description: Include versions, commands, output, and primary references.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested correction

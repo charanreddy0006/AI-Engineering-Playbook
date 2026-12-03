@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data and model artifacts
+data/raw/
+data/processed/
+artifacts/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Logs and coverage
+*.log
+.coverage
+htmlcov/
